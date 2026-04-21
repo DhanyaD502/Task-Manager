@@ -104,6 +104,16 @@ http://127.0.0.1:8000/tasks
 
 ---
 
+## 🎯 Key Concepts Used
+
+* MVC Architecture
+* Laravel Resource Routing
+* Form Validation
+* Blade Templating
+* Session Flash Messages
+
+---
+
 ## 📸 Screenshots
 
 ### 🏠 Home Page
