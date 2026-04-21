@@ -13,7 +13,6 @@ The Task Management System is a Laravel-based web application designed to simpli
 * ❌ Delete tasks
 * ✅ Mark tasks as completed
 * 🔺 Set task priority (Low / Medium / High)
-* 📋 View all tasks in an organized list
 * 🎨 Clean and responsive user interface
 
 ---
@@ -32,21 +31,15 @@ Follow these steps to run the project locally:
 
 ### 1. Clone the repository
 
-```
-git clone https://github.com/your-username/your-repository-name.git
-```
+https://github.com/DhanyaD502/Task-Manager
 
 ### 2. Navigate to project folder
 
-```
 cd task-manager
-```
 
 ### 3. Install dependencies
 
-```
 composer install
-```
 
 ### 4. Copy environment file
 
@@ -56,37 +49,27 @@ cp .env.example .env
 
 ### 5. Generate application key
 
-```
 php artisan key:generate
-```
 
 ### 6. Configure database
 
 Open `.env` file and update:
 
-```
 DB_DATABASE=task_manager  
 DB_USERNAME=root  
 DB_PASSWORD=  
-```
 
 ### 7. Run migrations
 
-```
 php artisan migrate
-```
 
 ### 8. Start development server
 
-```
 php artisan serve
-```
 
 ### 9. Open in browser
 
-```
 http://127.0.0.1:8000/tasks
-```
 
 ---
 
