@@ -43,9 +43,7 @@ composer install
 
 ### 4. Copy environment file
 
-```
 cp .env.example .env
-```
 
 ### 5. Generate application key
 
