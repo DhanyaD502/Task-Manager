@@ -95,15 +95,6 @@ http://127.0.0.1:8000/tasks
 
 ---
 
-## 🎯 Objectives
-
-* To develop a simple task management system
-* To improve productivity and task tracking
-* To implement CRUD operations using JavaScript
-* To design a clean and interactive UI
-
----
-
 ## 🎯 Key Concepts Used
 
 * MVC Architecture
